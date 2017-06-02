@@ -20,6 +20,8 @@ In this project, we use **Google Map API** to find out the mosque location and t
 * Download this project
 * Open Intel XDK platform
 * Go to PROJECTS tab and click on OPEN AN INTEL XDK PROJECT
-* Select 
+* Select fyppp.xdk
+* Go to BUILD tab and build the app in the desired platform
+* Run it in a real device or emulator (You can download App Review to run it in your device)
 
 
